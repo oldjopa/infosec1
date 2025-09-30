@@ -14,5 +14,5 @@ spring:
 
 app:
   jwt:
-    secret: "replace_this_with_a_secure_random_256_bit_string" # ? prod ??????? ? ????????
+    secret: "replace_this_with_a_secure_random_256_bit_string" # я думаю что так пойдет
     exp-ms: 3600000
